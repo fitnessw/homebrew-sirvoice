@@ -1,6 +1,6 @@
 cask "sirvoice" do
-  version "1.1.4"
-  sha256 "5a449f00961f6a53054f4f5fb887c631c035d2adf9e5770e97b4dde70abd9d8d"
+  version "1.1.5"
+  sha256 "6a77d50ed85cfc23f339e5c743f1378a92f55cc9fc792a5c83029789275b80f9"
 
   url "https://github.com/lwang2-godaddy/sirvoice/releases/download/v#{version}/SirVoice-#{version}.dmg"
   name "SirVoice"
